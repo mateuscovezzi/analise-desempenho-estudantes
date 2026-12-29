@@ -6,6 +6,8 @@
 
 **Professor:** José Thiago Holanda
 
+**Acesse o sistema:** https://desempenho-estudantes.streamlit.app
+
 ## Objetivo
 
 Sistema web para explorar as notas de matemática, leitura e escrita de um grupo de estudantes. Ele permite filtrar os dados, ver estatísticas e gráficos e comparar grupos, sem precisar programar.
